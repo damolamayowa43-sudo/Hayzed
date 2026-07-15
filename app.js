@@ -1,0 +1,1 @@
+function celebrate(){alert('🎂 Happy Birthday!');}
